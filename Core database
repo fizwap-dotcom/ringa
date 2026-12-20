@@ -1,0 +1,60 @@
+users
+- id
+- email
+- password_hash
+- role: user | creator | admin
+- date_of_birth
+- age_verified
+- status
+- created_at
+
+creator_verifications
+- id
+- user_id
+- identity_provider_reference
+- verification_status
+- consent_confirmed
+- reviewed_at
+
+profiles
+- id
+- user_id
+- display_name
+- bio
+- country
+- languages
+- avatar_url
+
+media
+- id
+- creator_id
+- type: photo | video
+- storage_key
+- price_usd
+- is_free_preview
+- moderation_status
+
+messages
+- id
+- conversation_id
+- sender_id
+- body
+- media_id
+- created_at
+
+purchases
+- id
+- buyer_id
+- media_id
+- amount_usd
+- payment_status
+- provider_reference
+
+reports
+- id
+- reporter_id
+- reported_user_id
+- message_id
+- media_id
+- reason
+- status
